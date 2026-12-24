@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/study-desk.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/study-desk-light.svg" />
-  <img src="assets/study-desk.svg" alt="Illustrated desk scene: a laptop running a Dhaka road network simulation, a reading lamp, and a cat asleep on a stack of books" width="100%" />
+  <img src="assets/study-desk.svg" alt="Illustrated desk scene: a laptop cycling a Dhaka road simulation, retrieval chart, and eval terminal; a softly glowing lamp; and a dozing cat on a stack of books" width="100%" />
 </picture>
 
 # Md. Ashik-Uz-Zaman
