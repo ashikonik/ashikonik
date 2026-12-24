@@ -165,9 +165,9 @@ at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 ## §7 · Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&theme=github-dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&bg_color=f6f3ec&color=1b2a4a&line=2a9d8f&point=b85a3e&area=true&hide_border=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&bg_color=f6f3ec&color=1b2a4a&line=2a9d8f&point=b85a3e&area=true&hide_border=true" alt="GitHub contribution activity graph for ashikonik" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashikonik&theme=github-dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashikonik&bg_color=f6f3ec&color=1b2a4a&line=2a9d8f&point=b85a3e&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashikonik&bg_color=f6f3ec&color=1b2a4a&line=2a9d8f&point=b85a3e&area=true&hide_border=true" alt="GitHub contribution activity graph for ashikonik" width="100%" />
 </picture>
 
 ---
