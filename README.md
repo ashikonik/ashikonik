@@ -1,26 +1,20 @@
-<div align="center">
-  <img src="assets/study-desk.svg" alt="an illustrated desk scene: a laptop running a live network diagram, a reading lamp, and a cat asleep on a stack of books" width="100%" />
-</div>
+<!-- Cat animation frames adapted from https://github.com/adryd325/oneko.js (MIT License, see assets/oneko-LICENSE.txt). -->
 
-<h1 align="center">Md. Ashik-Uz-Zaman</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/study-desk.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/study-desk-light.svg" />
+  <img src="assets/study-desk.svg" alt="Illustrated desk scene: a laptop running a Dhaka road network simulation, a reading lamp, and a cat asleep on a stack of books" width="100%" />
+</picture>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=3FB950&vCenter=true&width=640&lines=CSE+student+%40+East+West+University%3BResearch+assistant+%40+DHMAINetRG%3BSimulating+Dhaka+traffic%2C+one+packet+at+a+time%3BDebugging+IoT+protocols%2C+minding+a+cat%3BStill+early+in+this%2C+still+taking+notes" alt="Typing SVG" />
-</div>
+# Md. Ashik-Uz-Zaman
 
-<div align="center">
-  <a href="https://ashikonik.github.io"><img src="https://img.shields.io/badge/Portfolio-ashikonik.github.io-2A9D8F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/ashikonik"><img src="https://img.shields.io/badge/GitHub-ashikonik-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/ashikonik"><img src="https://img.shields.io/badge/LinkedIn-ashikonik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://scholar.google.com/citations?user=6up31n8AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-ashikonik-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>
-  <a href="https://orcid.org/0009-0008-1047-4361"><img src="https://img.shields.io/badge/ORCID-0009--0008--1047--4361-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://www.credly.com/users/md-ashik-uz-zaman"><img src="https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
-  <a href="mailto:ashikonik052@gmail.com"><img src="https://img.shields.io/badge/Email-ashikonik052%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&pause=1100&color=3FB950&vCenter=true&width=640&lines=CSE+student+%40+East+West+University%3BResearch+assistant+%40+DHMAINetRG%3BSimulating+Dhaka+traffic%2C+one+packet+at+a+time%3BDebugging+IoT+protocols%2C+minding+a+cat%3BStill+early+in+this%2C+still+taking+notes" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&pause=1100&color=21867A&vCenter=true&width=640&lines=CSE+student+%40+East+West+University%3BResearch+assistant+%40+DHMAINetRG%3BSimulating+Dhaka+traffic%2C+one+packet+at+a+time%3BDebugging+IoT+protocols%2C+minding+a+cat%3BStill+early+in+this%2C+still+taking+notes" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&pause=1100&color=21867A&vCenter=true&width=640&lines=CSE+student+%40+East+West+University%3BResearch+assistant+%40+DHMAINetRG%3BSimulating+Dhaka+traffic%2C+one+packet+at+a+time%3BDebugging+IoT+protocols%2C+minding+a+cat%3BStill+early+in+this%2C+still+taking+notes" alt="Animated role summary: CSE student at East West University, research assistant at DHMAINetRG, simulating Dhaka traffic one packet at a time" />
+</picture>
 
-<div align="center">
-  <img src="assets/oneko-idle.png" alt="" width="32" />
-</div>
+[Portfolio](https://ashikonik.github.io) · [GitHub](https://github.com/ashikonik) · [LinkedIn](https://www.linkedin.com/in/ashikonik) · [Google Scholar](https://scholar.google.com/citations?user=6up31n8AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-1047-4361) · [Credly](https://www.credly.com/users/md-ashik-uz-zaman) · [Email](mailto:ashikonik052@gmail.com)
 
 ```text
 $ cat profile.txt
@@ -34,7 +28,12 @@ Papers   : 4 published IEEE conference papers
 Projects : 16 (2 research, 14 software)
 Site     : https://ashikonik.github.io
 Grad     : May 2027 (expected) · CGPA 3.60 / 4.00
-# note: cat currently sleeping on an annotated PDF
+
+$ ./one-sim --status dhaka.osm
+nodes       : vehicles, pedestrians, 1 uncooperative bus
+route cache : warm (validated @ ICCIT 2025)
+transport   : PRIoTP — dropping stale packets politely
+cat         : asleep on annotated_draft_v7.pdf
 ```
 
 ## §1 · About
@@ -124,7 +123,7 @@ at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="52%">
 
 ### §5 · Skills
 
@@ -134,7 +133,7 @@ at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 - **Tools & OS** — Git, GitHub Actions, Docker, LaTeX, Linux (Arch, Debian), ONE Simulator, MCP
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="48%">
 
 ### §6 · Connect
 
@@ -145,6 +144,14 @@ at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 - [ORCID — 0009-0008-1047-4361](https://orcid.org/0009-0008-1047-4361)
 - [Credly — Verified Badges](https://www.credly.com/users/md-ashik-uz-zaman)
 - [ashikonik052@gmail.com](mailto:ashikonik052@gmail.com)
+
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cat-idle-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cat-idle-light.gif" />
+    <img src="assets/cat-idle-light.gif" alt="Small looping pixel-art calico cat sitting, perking its ears, scratching, and stretching" width="48" />
+  </picture>
+</p>
 
 </td>
 </tr>
@@ -157,15 +164,12 @@ at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 
 ## §7 · Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&theme=github-dark)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&theme=github-dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&bg_color=f6f3ec&color=1b2a4a&line=2a9d8f&point=b85a3e&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&bg_color=f6f3ec&color=1b2a4a&line=2a9d8f&point=b85a3e&area=true&hide_border=true" alt="GitHub contribution activity graph for ashikonik" width="100%" />
+</picture>
 
-<div align="center">
-  <img src="assets/oneko-idle.png" alt="" width="32" />
-</div>
+---
 
-## Colophon
-
-No trackers, no build step — just markdown, SVG, and a dozing calico cat
-(pixel mark adapted from [`adryd325/oneko.js`](https://github.com/adryd325/oneko.js),
-MIT License — see [`assets/oneko-LICENSE.txt`](assets/oneko-LICENSE.txt)).
-Same companion visits [ashikonik.github.io](https://ashikonik.github.io).
+<sub>No trackers, no build step — markdown, SVG, and a dozing calico cat (adapted from [`adryd325/oneko.js`](https://github.com/adryd325/oneko.js), MIT License — see [`assets/oneko-LICENSE.txt`](assets/oneko-LICENSE.txt)). Companion lives at [ashikonik.github.io](https://ashikonik.github.io).</sub>
