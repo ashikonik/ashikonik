@@ -1,9 +1,12 @@
-<!-- Cat animation frames adapted from https://github.com/adryd325/oneko.js (MIT License, see assets/oneko-LICENSE.txt). -->
+<!--
+  Banner illustration: unDraw "Programming" (https://undraw.co/license), sourced via balazser/undraw-svg-collection (MIT).
+  Cat animation frames adapted from https://github.com/adryd325/oneko.js (MIT License, see assets/oneko-LICENSE.txt).
+-->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/study-desk.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/study-desk-light.svg" />
-  <img src="assets/study-desk.svg" alt="Illustrated desk scene: a laptop cycling a Dhaka road simulation, retrieval chart, and eval terminal; a softly glowing lamp; and a dozing cat on a stack of books" width="100%" />
+  <img src="assets/study-desk.svg" alt="Illustrated study desk: a researcher working across a monitor labeled one-sim and a softly glowing laptop, with gently rising steam from a coffee mug" width="620" />
 </picture>
 
 # Md. Ashik-Uz-Zaman
@@ -172,4 +175,4 @@ at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 
 ---
 
-<sub>No trackers, no build step — markdown, SVG, and a dozing calico cat (adapted from [`adryd325/oneko.js`](https://github.com/adryd325/oneko.js), MIT License — see [`assets/oneko-LICENSE.txt`](assets/oneko-LICENSE.txt)). Companion lives at [ashikonik.github.io](https://ashikonik.github.io).</sub>
+<sub>No trackers, no build step — markdown, CSS-animated SVG (desk illustration from [unDraw](https://undraw.co/license)), and a dozing calico cat (adapted from [`adryd325/oneko.js`](https://github.com/adryd325/oneko.js), MIT License — see [`assets/oneko-LICENSE.txt`](assets/oneko-LICENSE.txt)). Companion lives at [ashikonik.github.io](https://ashikonik.github.io).</sub>
