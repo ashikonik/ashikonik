@@ -6,7 +6,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/study-desk.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/study-desk-light.svg" />
-  <img src="assets/study-desk.svg" alt="Illustrated study desk: a researcher working across a monitor labeled one-sim and a softly glowing laptop, with a steaming coffee mug and a cat sitting calmly beside it" width="620" />
+  <img src="assets/study-desk.svg" alt="Illustrated study desk: a researcher working across a monitor labeled one-sim and a softly glowing laptop with a steaming coffee mug, while a cat sits calmly on the right side of the desk" width="100%" />
 </picture>
 
 # Md. Ashik-Uz-Zaman
