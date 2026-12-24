@@ -9,15 +9,17 @@
 </div>
 
 <div align="center">
+  <a href="https://ashikonik.github.io"><img src="https://img.shields.io/badge/Portfolio-ashikonik.github.io-2A9D8F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/ashikonik"><img src="https://img.shields.io/badge/GitHub-ashikonik-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/ashikonik"><img src="https://img.shields.io/badge/LinkedIn-ashikonik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://scholar.google.com/citations?user=6up31n8AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-ashikonik-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://orcid.org/0009-0008-1047-4361"><img src="https://img.shields.io/badge/ORCID-0009--0008--1047--4361-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://www.credly.com/users/md-ashik-uz-zaman"><img src="https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
   <a href="mailto:ashikonik052@gmail.com"><img src="https://img.shields.io/badge/Email-ashikonik052%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <div align="center">
-  <img src="assets/cat-mark.svg" alt="" width="24" />
+  <img src="assets/oneko-idle.png" alt="" width="32" />
 </div>
 
 ```text
@@ -26,21 +28,26 @@ $ cat profile.txt
 Md. Ashik-Uz-Zaman
 ------------------
 Location : Dhaka, Bangladesh
-Focus    : IoV · IoT protocols · network simulation
-Group    : Research Assistant @ DHMAINetRG
-Papers   : 4 (3 published, 1 accepted)
-Open to  : Research collaborations & software projects
+Group    : Research Assistant @ DHMAINetRG — East West University
+Focus    : IoV (ONE Simulator) · PRIoTP · RAG · MCP tooling
+Papers   : 4 published IEEE conference papers
+Projects : 16 (2 research, 14 software)
+Site     : https://ashikonik.github.io
+Grad     : May 2027 (expected) · CGPA 3.60 / 4.00
+# note: cat currently sleeping on an annotated PDF
 ```
 
 ## §1 · About
 
 I'm a Computer Science student at East West University in Dhaka and a research
-assistant at the DHMAINetRG group, where I work on computer networks and IoT
-protocols. Most of my research uses the ONE Simulator to study how
-Internet-of-Vehicles traffic behaves on the real road network of Dhaka, which
-has so far produced a few IEEE conference papers. Alongside research, I build
-small software projects — from a patient-record platform to a metro ticketing
-CLI in C.
+assistant at the DHMAINetRG group, working on computer networks and IoT
+protocols. My research on Internet-of-Vehicles simulation in the ONE Simulator
+and a context-aware partial-reliable IoT transport protocol (PRIoTP) has
+produced four published IEEE conference papers (DCOSS-IoT 2026, QPAIN 2026,
+ICCIT 2025). Alongside research, I build production software and developer
+tooling — from a self-hostable collaborative LaTeX workspace and a RAG-based
+laptop recommender to a patient-owned medical-records platform, a full-stack
+e-commerce stack for Bangladesh, and open-source MCP servers.
 
 I'm still early in my research journey, and I learn something new on every
 project. A cat sleeps on whatever paper I'm currently annotating; the
@@ -49,43 +56,71 @@ simulation, or software.
 
 ## §2 · Research Interests
 
-<img src="assets/cat-mark.svg" width="16" alt="" /> **Internet-of-Vehicles (IoV)** — urban mobility and DTN routing, validated
-against Dhaka's actual road network. *See [2], [3].*
-
-<img src="assets/cat-mark.svg" width="16" alt="" /> **IoT protocols** — context-aware, partially reliable application-layer
-delivery with edge intelligence. *See [1].*
-
-<img src="assets/cat-mark.svg" width="16" alt="" /> **Network simulation** — reproducible experiments in the ONE Simulator,
-the shared methodology behind the IoV work above.
+- **Internet-of-Vehicles (IoV)** — urban mobility and DTN routing, validated
+  against Dhaka's actual road network. *See [3], [4].*
+- **IoT protocols** — context-aware, partially reliable application-layer
+  delivery with edge intelligence. *See [1].*
+- **Network simulation** — reproducible experiments in the ONE Simulator, the
+  shared methodology behind the IoV work above.
+- **Applied AI & retrieval** — domain-specific language models and RAG
+  pipelines. *See [2].*
 
 ## §3 · Publications
 
-- **[1]** PRIoTP: Towards Context-Aware Partial Reliable Application-Layer IoT Protocol
-  with Edge Intelligence — ISIoT 2026 · `Accepted`
-- **[2]** Integration and Validation of Map Data in the ONE Simulator: IoV in Dhaka City
-  Perspective — ICCIT 2025, IEEE ·
-  [DOI: 10.1109/ICCIT68739.2025.11491083](https://doi.org/10.1109/ICCIT68739.2025.11491083) · `Published`
-- **[3]** The Impact of Pedestrian Movement on IoV Performance and Simulation —
-  ICCIT 2025, IEEE ·
-  [DOI: 10.1109/ICCIT68739.2025.11491296](https://doi.org/10.1109/ICCIT68739.2025.11491296) · `Published`
-- **[4]** Design and Implementation of a GPT for Universities of Bangladesh, 2026 —
-  QPAIN, IEEE ·
-  [DOI: 10.1109/QPAIN69676.2026.11545594](https://doi.org/10.1109/QPAIN69676.2026.11545594) · `Published`
+- **[1]** PRIoTP: Towards Context-Aware Partial Reliable Application-Layer IoT
+  Protocol with Edge Intelligence — *2026 22nd IEEE International Conference on
+  Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)* ·
+  [IEEE Xplore](https://ieeexplore.ieee.org/document/11659426) ·
+  [DOI: 10.1109/DCOSS-IoT69657.2026.00109](https://doi.org/10.1109/DCOSS-IoT69657.2026.00109) ·
+  `Published`
+- **[2]** Design and Implementation of a Generative Pre-Trained Transformer for
+  Universities of Bangladesh — *2026 IEEE 2nd International Conference on Quantum
+  Photonics, Artificial Intelligence & Networking (QPAIN)* ·
+  [IEEE Xplore](https://ieeexplore.ieee.org/document/11545594/) ·
+  [DOI: 10.1109/QPAIN69676.2026.11545594](https://doi.org/10.1109/QPAIN69676.2026.11545594) ·
+  `Published`
+- **[3]** Integration and Validation of Map Data in the ONE Simulator: IoV in
+  Dhaka City Perspective — *2025 28th International Conference on Computer and
+  Information Technology (ICCIT), IEEE* ·
+  [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11491083) ·
+  [DOI: 10.1109/ICCIT68739.2025.11491083](https://doi.org/10.1109/ICCIT68739.2025.11491083) ·
+  `Published`
+- **[4]** The Impact of Pedestrian Movement on IoV Performance and Simulation —
+  *2025 28th International Conference on Computer and Information Technology
+  (ICCIT), IEEE* ·
+  [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11491296) ·
+  [DOI: 10.1109/ICCIT68739.2025.11491296](https://doi.org/10.1109/ICCIT68739.2025.11491296) ·
+  `Published`
 
-## §4 · Projects
+## §4 · Selected Projects
 
 | Project | Area | Stack | Year |
 |---|---|---|---|
-| IoV Simulation of Dhaka City¹ | research | ONE Simulator, Java, OpenStreetMap, DTN Routing | 2025 |
-| PRIoTP: Partial-Reliable IoT Protocol² | research | IoT, Network Protocols, Edge Computing | 2026 |
-| [MediCare](https://github.com/ashikonik/MediCare)³ · [demo](https://medi-care-orpin-phi.vercel.app) | software | TypeScript, Next.js, Prisma, PostgreSQL, OCR | 2026 |
-| [Laptop RAG Recommender](https://github.com/ashikonik/cse488-laptop-rag) `in progress` | software | Python, FastAPI, FAISS, Spark, Sentence-Transformers | 2026 |
+| [freeLatex](https://github.com/ashikonik/freeLatex) | software | React 19, TypeScript, CodeMirror 6, Yjs, Fastify, Tectonic, SQLite, Docker | 2026 |
+| PRIoTP: Partial-Reliable IoT Transport¹ | research | IoT, Network Protocols, Edge Intelligence, RL | 2026 |
+| [CherrySo](https://github.com/ashikonik/cherryso) | software | Next.js 15, TypeScript, Tailwind v4, Drizzle, PostgreSQL, Supabase, Upstash | 2026 |
+| [Free-Tier STORM](https://github.com/ashikonik/storm-free) | software | Python, Multi-Provider LLM Failover, DuckDuckGo, Streamlit | 2026 |
+| [LapWise AI](https://github.com/ashikonik/laptop_recommender) | software | React 19, FastAPI, Apache Spark, PySpark, FAISS HNSW, Qdrant | 2025 |
+| [MediCare](https://github.com/ashikonik/MediCare)² · [demo](https://medi-care-orpin-phi.vercel.app) | software | Next.js 16, TypeScript, Prisma 7, PostgreSQL, Google Cloud Vision OCR | 2025 |
+| IoV Simulation of Dhaka City³ | research | ONE Simulator, Java, OpenStreetMap, DTN Routing | 2025 |
+| [Monochrome Music Apps](https://github.com/ashikonik/monochrome-music-apps) | software | Electron, Capacitor, JavaScript, NSIS, electron-builder | 2025 |
 | [Metro Rail Ticketing System](https://github.com/ashikonik/Metro-Rail-Ticketing-System) | software | C, CLI Design | 2024 |
 | Library Management System⁴ | software | Java, JavaFX, OOP, File Persistence | 2024 |
 
-<sub>¹ ² see Publications — ¹ refs [2], [3]; ² ref [1] · ³ designed under the working
-names MediVault and CareNexus before this implementation · ⁴ coursework project, not
-published as a public repository</sub>
+### Open-Source MCP Tooling (2026)
+
+| Server | Purpose | Stack |
+|---|---|---|
+| [skills-library-mcp](https://github.com/ashikonik/skills-library-mcp) | 1,027 agent skills & 115 personas indexed offline over stdio | JavaScript, MCP, Node.js |
+| [toolshed-mcp](https://github.com/ashikonik/toolshed-mcp) | Unified local registry with BM25 search, dedup & MCP proxying | TypeScript, MCP, BM25 |
+| [orchestrator-mcp](https://github.com/ashikonik/orchestrator-mcp) | 22-tool task board & git workflow with 54-rule policy gate (`shell: false`) | TypeScript, MCP |
+| [verifier-mcp](https://github.com/ashikonik/verifier-mcp) | Manifest-resolved checks with SHA-256-digested run records | TypeScript, MCP |
+| [content-creation-mcp](https://github.com/ashikonik/content-creation-mcp) | Multimodal creative skills rendered into 5 agent dialects | TypeScript, MCP, HTTP/Stdio |
+| [mcp-collection](https://github.com/ashikonik/mcp-collection) | Unified setup & health-check CLI across 6 AI harnesses | Shell, Node.js, MCP |
+
+<sub>¹ see ref [1] · ² evolved from MediVault (SRS) and CareNexus (design doc) ·
+³ see refs [3], [4] · ⁴ coursework project, private repository · Full write-ups
+at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 
 <table>
 <tr>
@@ -93,35 +128,44 @@ published as a public repository</sub>
 
 ### §5 · Skills
 
-- **Programming Languages** — C, C++, Java, Python, JavaScript
-- **Web & Database** — HTML, CSS, React, Express, MySQL
-- **Research Tools** — ONE Simulator, LaTeX, Git & GitHub
-- **Other** — VS Code, Adobe Photoshop, Academic Writing
+- **Languages** — C, C++, Java, Python, JavaScript, TypeScript, SQL
+- **Web & Backend** — React, Next.js, Node.js, FastAPI, Express.js, Tailwind CSS, Vite
+- **Data & Vector** — PostgreSQL, MySQL, Apache Spark, PySpark, Qdrant, FAISS, Prisma
+- **Tools & OS** — Git, GitHub Actions, Docker, LaTeX, Linux (Arch, Debian), ONE Simulator, MCP
 
 </td>
 <td valign="top" width="50%">
 
 ### §6 · Connect
 
-- [GitHub](https://github.com/ashikonik)
-- [LinkedIn](https://www.linkedin.com/in/ashikonik)
+- [Portfolio — ashikonik.github.io](https://ashikonik.github.io)
+- [GitHub — @ashikonik](https://github.com/ashikonik)
+- [LinkedIn — @ashikonik](https://www.linkedin.com/in/ashikonik)
 - [Google Scholar](https://scholar.google.com/citations?user=6up31n8AAAAJ&hl=en)
-- [ORCID](https://orcid.org/0009-0008-1047-4361)
+- [ORCID — 0009-0008-1047-4361](https://orcid.org/0009-0008-1047-4361)
+- [Credly — Verified Badges](https://www.credly.com/users/md-ashik-uz-zaman)
 - [ashikonik052@gmail.com](mailto:ashikonik052@gmail.com)
 
 </td>
 </tr>
 </table>
 
+### Certifications
+
+- **CYBRIXEN Certified Cyber Ready (CCCR)** — Cybrixen · Issued 19 October 2026 (`CCCR-2026-8176`)
+- **RED FLAG CTF 2026** — Certificate of Participation · Peshawar Pentesters Community · 17 October 2026
+
 ## §7 · Activity
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ashikonik&theme=github-dark)
 
 <div align="center">
-  <img src="assets/cat-mark.svg" alt="" width="24" />
+  <img src="assets/oneko-idle.png" alt="" width="32" />
 </div>
 
 ## Colophon
 
-No frameworks, no trackers, no build step — just markdown, SVG, and a dozing
-cat. Thanks for reading this far.
+No trackers, no build step — just markdown, SVG, and a dozing calico cat
+(pixel mark adapted from [`adryd325/oneko.js`](https://github.com/adryd325/oneko.js),
+MIT License — see [`assets/oneko-LICENSE.txt`](assets/oneko-LICENSE.txt)).
+Same companion visits [ashikonik.github.io](https://ashikonik.github.io).
