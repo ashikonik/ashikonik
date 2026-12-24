@@ -27,7 +27,7 @@ Md. Ashik-Uz-Zaman
 Location : Dhaka, Bangladesh
 Group    : Research Assistant @ DHMAINetRG — East West University
 Focus    : IoV (ONE Simulator) · PRIoTP · RAG · MCP tooling
-Papers   : 4 published IEEE conference papers
+Papers   : 5 published papers (IEEE & ACM)
 Projects : 16 (2 research, 14 software)
 Site     : https://ashikonik.github.io
 Grad     : May 2027 (expected) · CGPA 3.60 / 4.00
@@ -43,10 +43,10 @@ cat         : asleep on annotated_draft_v7.pdf
 
 I'm a Computer Science student at East West University in Dhaka and a research
 assistant at the DHMAINetRG group, working on computer networks and IoT
-protocols. My research on Internet-of-Vehicles simulation in the ONE Simulator
-and a context-aware partial-reliable IoT transport protocol (PRIoTP) has
-produced four published IEEE conference papers (DCOSS-IoT 2026, QPAIN 2026,
-ICCIT 2025). Alongside research, I build production software and developer
+protocols. My research on Internet-of-Vehicles simulation in the ONE Simulator, a
+context-aware partial-reliable IoT transport protocol (PRIoTP), and IoT
+network anomaly analysis has produced five published IEEE and ACM conference
+papers (NSysS '26, DCOSS-IoT 2026, QPAIN 2026, ICCIT 2025). Alongside research, I build production software and developer
 tooling — from a self-hostable collaborative LaTeX workspace and a RAG-based
 laptop recommender to a patient-owned medical-records platform, a full-stack
 e-commerce stack for Bangladesh, and open-source MCP servers.
@@ -59,35 +59,43 @@ simulation, or software.
 ## §2 · Research Interests
 
 - **Internet-of-Vehicles (IoV)** — urban mobility and DTN routing, validated
-  against Dhaka's actual road network. *See [3], [4].*
-- **IoT protocols** — context-aware, partially reliable application-layer
-  delivery with edge intelligence. *See [1].*
+  against Dhaka's actual road network. *See [4], [5].*
+- **IoT protocols & anomaly analysis** — context-aware, partially reliable
+  application-layer delivery with edge intelligence, and protocol-aware
+  manifold anomaly analysis. *See [1], [2].*
 - **Network simulation** — reproducible experiments in the ONE Simulator, the
   shared methodology behind the IoV work above.
 - **Applied AI & retrieval** — domain-specific language models and RAG
-  pipelines. *See [2].*
+  pipelines. *See [3].*
 
 ## §3 · Publications
 
-- **[1]** PRIoTP: Towards Context-Aware Partial Reliable Application-Layer IoT
+- **[1]** Protocol-Aware Geometric Inconsistency Analysis Framework for IoT
+  Network Manifold Anomalies — *Proceedings of the 13th International Conference
+  on Next Generation Computing, Communication, Systems and Security (NSysS '26),
+  ACM, pp. 64–71* ·
+  [ACM DL](https://dl.acm.org/doi/10.1145/3872188.3872206) ·
+  [DOI: 10.1145/3872188.3872206](https://doi.org/10.1145/3872188.3872206) ·
+  `Published`
+- **[2]** PRIoTP: Towards Context-Aware Partial Reliable Application-Layer IoT
   Protocol with Edge Intelligence — *2026 22nd IEEE International Conference on
   Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)* ·
   [IEEE Xplore](https://ieeexplore.ieee.org/document/11659426) ·
   [DOI: 10.1109/DCOSS-IoT69657.2026.00109](https://doi.org/10.1109/DCOSS-IoT69657.2026.00109) ·
   `Published`
-- **[2]** Design and Implementation of a Generative Pre-Trained Transformer for
+- **[3]** Design and Implementation of a Generative Pre-Trained Transformer for
   Universities of Bangladesh — *2026 IEEE 2nd International Conference on Quantum
   Photonics, Artificial Intelligence & Networking (QPAIN)* ·
   [IEEE Xplore](https://ieeexplore.ieee.org/document/11545594/) ·
   [DOI: 10.1109/QPAIN69676.2026.11545594](https://doi.org/10.1109/QPAIN69676.2026.11545594) ·
   `Published`
-- **[3]** Integration and Validation of Map Data in the ONE Simulator: IoV in
+- **[4]** Integration and Validation of Map Data in the ONE Simulator: IoV in
   Dhaka City Perspective — *2025 28th International Conference on Computer and
   Information Technology (ICCIT), IEEE* ·
   [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11491083) ·
   [DOI: 10.1109/ICCIT68739.2025.11491083](https://doi.org/10.1109/ICCIT68739.2025.11491083) ·
   `Published`
-- **[4]** The Impact of Pedestrian Movement on IoV Performance and Simulation —
+- **[5]** The Impact of Pedestrian Movement on IoV Performance and Simulation —
   *2025 28th International Conference on Computer and Information Technology
   (ICCIT), IEEE* ·
   [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11491296) ·
@@ -120,8 +128,8 @@ simulation, or software.
 | [content-creation-mcp](https://github.com/ashikonik/content-creation-mcp) | Multimodal creative skills rendered into 5 agent dialects | TypeScript, MCP, HTTP/Stdio |
 | [mcp-collection](https://github.com/ashikonik/mcp-collection) | Unified setup & health-check CLI across 6 AI harnesses | Shell, Node.js, MCP |
 
-<sub>¹ see ref [1] · ² evolved from MediVault (SRS) and CareNexus (design doc) ·
-³ see refs [3], [4] · ⁴ coursework project, private repository · Full write-ups
+<sub>¹ see ref [2] · ² evolved from MediVault (SRS) and CareNexus (design doc) ·
+³ see refs [4], [5] · ⁴ coursework project, private repository · Full write-ups
 at [ashikonik.github.io/projects](https://ashikonik.github.io/projects)</sub>
 
 <table>
