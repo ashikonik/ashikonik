@@ -1,12 +1,12 @@
 <!--
-  Banner illustration: unDraw "Programming" (https://undraw.co/license), sourced via balazser/undraw-svg-collection (MIT).
+  Banner illustration: unDraw "Programming" + "Cat" (https://undraw.co/license), sourced via balazser/undraw-svg-collection (MIT).
   Cat animation frames adapted from https://github.com/adryd325/oneko.js (MIT License, see assets/oneko-LICENSE.txt).
 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/study-desk.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/study-desk-light.svg" />
-  <img src="assets/study-desk.svg" alt="Illustrated study desk: a researcher working across a monitor labeled one-sim and a softly glowing laptop, with gently rising steam from a coffee mug" width="620" />
+  <img src="assets/study-desk.svg" alt="Illustrated study desk: a researcher working across a monitor labeled one-sim and a softly glowing laptop, with a steaming coffee mug and a cat sitting calmly beside it" width="620" />
 </picture>
 
 # Md. Ashik-Uz-Zaman
