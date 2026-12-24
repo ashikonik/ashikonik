@@ -59,7 +59,7 @@
         16%  { transform: translate(-86px, 0px); }
         20%  { transform: translate(-106px, -2px); }
         24%  { transform: translate(-112px, 0px); }
-        /* 24-44%: pause near mug & purr */
+        /* 24-44%: pause near mug and purr */
         43%  { transform: translate(-112px, 0px); }
         /* 44-60%: playful zoomies double-hop back right */
         47%  { transform: translate(-90px, -16px); }
@@ -92,7 +92,7 @@
         95%, 100% { transform: rotate(0deg) scaleY(1); }
       }
 
-      /* Eye blink & sleepy closed-eye swap */
+      /* Eye blink and sleepy closed-eye swap */
       .cat-eyes-open {
         animation: eyes-open 14s steps(1, end) infinite;
       }
@@ -145,7 +145,7 @@
         84% { opacity: 0; transform: translate(18px, -32px); }
       }
 
-      /* Staged mood bubbles (one at a time, crisp & readable) */
+      /* Staged mood bubbles (one at a time, crisp and readable) */
       .bubble { opacity: 0; }
       .b-patrol { animation: b-patrol-anim 14s ease-in-out infinite; }
       .b-purr   { animation: b-purr-anim 14s ease-in-out infinite; }
